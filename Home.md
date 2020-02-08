@@ -12,7 +12,7 @@ This is the 1st page users see, when they visit out website. They have the optio
 1. Input validation: 
 The application validates user input as well. It informs the user if they click search button without entering any value either in city or state textbox.
 ![](https://github.com/paul-gmz/ASE-Lab2/blob/master/documentation/empty_alert.png)
-1. Components & services
+1. Components & services:
 We have few components and a service. weather service provides a specialized class that performs most of our data gathering. Weather service has two method getCurrentWeather & getHourlyWeather, which expect location as an argument and calls the OpenWeatherMap, retrieves the data and maps the data to our weather interface (user-defined data type). 
 ![](https://github.com/paul-gmz/ASE-Lab2/blob/master/documentation/weather_service.png)
 TopNavBar component displays the TopNavbar. Weather component displays the weather details. It subscribes to the getCurrentWeather method from weather services and includes appropriate image depending weather condition. It also subscribes to getHourlyWeather and displays it in the website. weather.html page uses bootstrap to visualize the gathered data in a nice UI.
